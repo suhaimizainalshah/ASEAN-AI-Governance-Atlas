@@ -34,7 +34,9 @@ Interactive atlas by Suhaimi Zainal Shah, with assistance from Claude AI (Anthro
 An earlier version was published on itch.io; this page replaces it. Consider adding a note on the itch.io page pointing here.
 
 ## Privacy
-One page, with everything inside it: no cookies, no analytics, and no requests to other websites (its content security policy allows none).
+One page, with everything inside it: no cookies. Visits are counted anonymously with GoatCounter, and not at all if the browser sends Do Not
+Track or Global Privacy Control. Its content security policy allows GoatCounter's two addresses (`gc.zgo.at` for the counting script,
+`suhaimizs.goatcounter.com` for the count) and nothing else from other websites.
 
 ## Files
 | File | What it is |

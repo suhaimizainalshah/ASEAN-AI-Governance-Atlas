@@ -8,7 +8,7 @@
 <meta property="og:title" content="ASEAN AI Governance Atlas: an archived 2022–2025 snapshot">
 <meta property="og:url" content="https://aibenar.dev/ASEAN-AI-Governance-Atlas/">
 <meta name="description" content="An archived snapshot of AI governance and AI safety in the eleven ASEAN member states, 2022–2025: AI readiness scores, milestones, incidents and hazards. For live, source-linked records, see the ASEAN AI Governance and Safety Tracker.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' https://gc.zgo.at; img-src data: https://suhaimizs.goatcounter.com; connect-src https://suhaimizs.goatcounter.com; base-uri 'none'; form-action 'none'">
 <style>
 :root{--zero:#e9ebef;--bg:#f6f4ee;--surface:#fff;--ink:#14213d;--muted:#55607a;--line:#d9dbe2;--accent:#1d4e89;--gold:#b8860b;--sea:#e6eef5;--land:#d9dce1;--focus:#f0a500;--chip:#eef1f6}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--zero:#33405c;--bg:#0d1526;--surface:#141f36;--ink:#e9edf5;--muted:#a5afc4;--line:#2a3756;--accent:#7fb2ff;--gold:#e0b84d;--sea:#10213b;--land:#26324a;--focus:#ffcf5a;--chip:#1c2945}}
@@ -151,6 +151,7 @@ footer{color:var(--muted);font-size:.88rem;padding:1.2rem 0 2rem}
 
 <footer><div class="wrap">
   <p>Developed with contributions from the research sprint team. Interactive atlas by Suhaimi Zainal Shah, with assistance from Claude AI (Anthropic).</p>
+  <p>This page sets no cookies. Visits are counted anonymously with GoatCounter, which records no personal data, and not at all if your browser sends Do Not Track or Global Privacy Control.</p>
   <p>Sources: Oxford Insights Government AI Readiness Index 2025 · OECD AI Incidents Monitor (AIM) · ASEAN Secretariat · Natural Earth.</p>
   <nav class="sitenav" aria-label="Site"><a href="https://aibenar.dev/">AI Benar home</a><a href="https://aibenar.dev/ASEAN-AI-Governance-Tracker/">ASEAN tracker (current)</a><a href="https://aibenar.dev/sitemap/">Site map</a><a href="https://aibenar.dev/blog/">Blog</a></nav>
 </div></footer>
@@ -279,5 +280,8 @@ function select(c) { state.sel = state.sel === c ? null : c; render(); }
 })();
 drawBase(); drawControls(); render();
 </script>
+<script>/* Anonymous visit counting with GoatCounter: no cookies, no personal data, and nothing at all if the browser sends Do Not Track or Global Privacy Control. */
+(function () { if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl || !/^https?:$/.test(location.protocol)) return;
+  var s = document.createElement('script'); s.async = true; s.src = 'https://gc.zgo.at/count.js'; s.setAttribute('data-goatcounter', 'https://suhaimizs.goatcounter.com/count'); document.head.appendChild(s); })();</script>
 </body>
 </html>
