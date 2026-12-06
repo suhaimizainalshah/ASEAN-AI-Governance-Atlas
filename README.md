@@ -43,3 +43,6 @@ Track or Global Privacy Control. Its content security policy allows GoatCounter'
 | --- | --- |
 | `index.html` | The whole atlas: page, styles, data and map |
 | `.nojekyll` | Tells GitHub Pages to publish the file as it is |
+
+## Licence
+The atlas code is licensed under the MIT licence — see `LICENSE`. The compiled dataset in `index.html` is licensed under a Creative Commons Attribution 4.0 International Licence (CC BY 4.0) — see `DATA-LICENSE.md`. The underlying source data remains subject to its owners' terms; see "Where the data comes from" above.
